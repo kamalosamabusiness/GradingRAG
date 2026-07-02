@@ -1,6 +1,16 @@
+# GradeMyPapers-RAG
+Is a RAG that takes tables of students grades and allows you to ask question about them
+
+## Features: 
+- Accpets multple formats (excel, CSV)
+- Fully runs locally
+- uses regix for simple questions
+- uses RAG for complex questions
+- easily modifiable for adding a more advance LLMs
+
 ### **Setup Process:**
 
-**1. Open the Folder: Open the JIC\_Grading\_App folder on the Desktop.**
+**1. Open the Folder: Open the zip folder on the Desktop.**
 
 
 
