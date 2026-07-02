@@ -1,4 +1,4 @@
-# GradeMyPapers-RAG
+# ✅ GradeMyPapers-RAG
 Is a RAG that takes tables of students grades and allows you to ask question about them
 
 ## Features: 
