@@ -8,7 +8,7 @@ Is a RAG that takes tables of students grades and allows you to ask question abo
 - uses RAG for complex questions
 - easily modifiable for adding a more advance LLMs
 
-### **Setup Process:**
+## **Setup Process:**
 
 **1. Open the Folder: Open the zip folder on the Desktop.**
 
